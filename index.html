@@ -43,7 +43,7 @@ a{color:inherit}
 h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.08;letter-spacing:-0.01em;margin:0;text-wrap:balance}
 p{margin:0}
 .wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-section{padding-block:clamp(64px,9vw,112px);scroll-margin-top:70px}
+section{padding-block:clamp(48px,6vw,72px);scroll-margin-top:70px}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
 .h2{font-size:clamp(34px,4.8vw,56px)}
 .h2 span{color:var(--gold-ink)}
@@ -75,7 +75,7 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backgroun
 .mobile-menu a{text-decoration:none;font-weight:600;padding:11px 0;font-size:17px;border-bottom:1px solid var(--line)}
 
 /* HERO */
-.hero{padding-block:clamp(36px,5vw,72px) clamp(56px,7vw,96px)}
+.hero{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,64px)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
 .hero-photo{order:2;position:relative;min-width:0}
 .hero-photo img{display:block;width:100%;border-radius:var(--r);aspect-ratio:1000/1112;object-fit:cover;max-width:100%;height:auto}
@@ -255,8 +255,8 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
 .pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 @media (min-width:981px){#learn .pay-grid{grid-template-columns:repeat(3,1fr)}}
 /* even spacing */
-#hours{padding-top:clamp(64px,9vw,112px)}
-#va-plans,#community{padding-top:0}
+#pay{padding-top:clamp(48px,6vw,72px)}
+#community{padding-top:0}
 .pay-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .pay-card h3{font-size:26px}
 .pay-card p{color:var(--muted);font-size:15px;flex:1}
@@ -398,22 +398,6 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
   </div>
 </section>
 
-<!-- OPERATING HOURS -->
-<section class="pay" id="hours">
-  <div class="wrap">
-    <div class="pay-head">
-      <span class="eyebrow">Operating hours</span>
-      <h2 class="h2">Remote Executive Support. Digital Expertise. <span>Reliable Delivery.</span></h2>
-      <p class="lead">SheMoney is a South African-based remote Tech Executive VA and digital services business supporting entrepreneurs, professionals and growing businesses locally and internationally.</p>
-    </div>
-    <div class="pay-card">
-      <span class="eyebrow">My dedicated operating hours</span>
-      <p style="color:var(--ink);font-size:17px;line-height:2">Monday to Friday: 18:00–22:00 SAST<br>Saturday: 09:00–17:00 SAST<br>Sunday: 09:00–15:00 SAST</p>
-      <p>Client tasks are scheduled according to agreed priorities, project requirements and deadlines. Requests received outside operating hours are addressed during the next scheduled working period. Client meetings are arranged by prior appointment.</p>
-    </div>
-  </div>
-</section>
-
 <!-- VA PLANS -->
 <section class="va-plans" id="va-plans">
   <div class="wrap">
@@ -430,7 +414,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
         <h3>Starter</h3>
         <div class="price"><span class="amt" data-zar="R3,000" data-usd="$199">R3,000</span><small> per month</small></div>
         <p class="for">For founders who need the basics handled. For example: your inbox sorted, meetings booked and everyday admin kept up to date.</p>
-        <ul><li>Up to 10 hours of support a month</li><li>Email &amp; calendar management</li><li>Admin &amp; scheduling</li><li>Replies usually by the next day</li></ul>
+        <ul><li>Up to 10 hours of support a month</li><li>Email &amp; calendar management</li><li>Admin &amp; scheduling</li><li>Replies during operating hours</li></ul>
         <a href="#contact" class="btn btn-line" data-pick="VA Starter package (monthly)">Choose Starter</a>
       </div>
       <div class="plan pop">
@@ -445,7 +429,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
         <h3>Premium</h3>
         <div class="price"><span class="amt" data-zar="R9,500" data-usd="$599">R9,500</span><small> per month</small></div>
         <p class="for">My widest level of support. For example: admin, content, newsletters and business tools looked after together.</p>
-        <ul><li>Up to 40 hours of support a month</li><li class="plus">Everything in Standard, plus</li><li>Blog &amp; newsletter writing</li><li>Email marketing setup &amp; campaigns</li><li>Business systems &amp; tools support</li><li>Priority WhatsApp access during operating hours</li></ul>
+        <ul><li>Up to 30 hours of support a month</li><li class="plus">Everything in Standard, plus</li><li>Blog &amp; newsletter writing</li><li>Email marketing setup &amp; campaigns</li><li>Business systems &amp; tools support</li><li>Priority WhatsApp: your messages come first, during operating hours</li></ul>
         <a href="#contact" class="btn btn-line" data-pick="VA Premium package (monthly)">Choose Premium</a>
       </div>
     </div>
@@ -527,7 +511,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
         <a href="#web-plans"><b>Mobile friendly</b><span>Looks great on every phone</span></a>
         <a href="#web-plans"><b>WhatsApp button</b><span>Clients reach you in one tap</span></a>
         <a href="#web-plans"><b>Found on Google</b><span>Search setup included</span></a>
-        <a href="#web-plans"><b>Delivered fast</b><span>From 5 working days</span></a>
+        <a href="#web-plans"><b>Delivered fast</b><span>From 5 working days after we receive your content</span></a>
       </div>
     </div>
     <div class="plans" id="web-plans">
@@ -555,6 +539,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
       </div>
     </div>
     <p class="note">Website maintenance from <span class="amt" data-zar="R800" data-usd="$55">R800</span> per month. <a href="#contact">Ask me about it.</a></p>
+    <p class="note">Website timelines start once I have received all the content, materials and approvals I need from you. The number of revision rounds is stated in your written quote. Extra changes are quoted first.</p>
   </div>
 </section>
 
@@ -649,7 +634,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
       <details open><summary>What does a Tech Executive VA do?</summary><p>I do everything a traditional executive assistant does, like managing your calendar, inbox and admin, and I also look after the digital side: your website, email marketing, social media and business tools.</p></details>
       <details><summary>Do you work with clients outside South Africa?</summary><p>Yes. I work remotely with business owners anywhere in the world. I am based in Johannesburg on South African time (GMT+2), and I support clients across Africa, the UK, Europe, the US and beyond. My booking page shows available times in your own time zone, and all prices are available in US dollars.</p></details>
       <details><summary>Do I need a long contract?</summary><p>No. VA packages run month to month. You can cancel at any time with one month's written notice by email or WhatsApp.</p></details>
-      <details><summary>How quickly will you reply?</summary><p>I usually reply by the next day, and within two days at the latest. Premium includes priority WhatsApp access during operating hours.</p></details>
+      <details><summary>How quickly will you reply?</summary><p>I handle requests during my <a href="#hours">operating hours</a>. Requests received outside these hours are attended to in the next working period, and meetings are by prior appointment. Turnaround times are agreed according to the work required. Premium includes priority WhatsApp access, which means your messages are attended to first during these hours.</p></details>
       <details><summary>Will my information stay private?</summary><p>Yes. I keep your information private and can sign a non-disclosure agreement.</p></details>
       <details><summary>Can you create a custom package for me?</summary><p>Yes. <a href="https://calendar.app.google/25A61mCaSA6PCBRG7" target="_blank" rel="noopener" style="color:var(--gold-ink);font-weight:700">Book the free discovery call</a> and I'll put together a package around the work you actually need done.</p></details>
       <details><summary>How do I pay?</summary><p>Clients in South Africa pay by bank transfer (EFT) in rand. Clients outside South Africa pay with PayPal in US dollars, at <a href="https://www.paypal.me/shemoneyza" target="_blank" rel="noopener" style="color:var(--gold-ink);font-weight:700">paypal.me/shemoneyza</a>. First we agree on your package and price, then I send you the payment link or invoice. Please pay only after that.</p></details>
@@ -664,7 +649,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
     <div class="contact-info">
       <span class="eyebrow">Get in touch</span>
       <h2 class="h2">Let's talk about <span>your business</span></h2>
-      <p class="lead">Wherever you are, send me a message and I'll get back to you on WhatsApp or email, usually by the next day and within two days at the latest.</p>
+      <p class="lead">Wherever you are, send me a message and I'll get back to you on WhatsApp or email during my <a href="#hours">operating hours</a>.</p>
       <div>
         <a class="c-line" href="tel:+27732077775"><small>Call</small><span>+27 73 207 7775</span></a>
         <a class="c-line" href="https://wa.me/27732077775?text=Hi%20Elsie%21%20I%20found%20you%20on%20shemoney.co.za" target="_blank" rel="noopener"><small>WhatsApp</small><span>Chat with me now</span></a>
@@ -731,7 +716,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
     </details>
     <details><summary>Payments, cancellations &amp; refunds</summary>
       <p><strong>VA packages</strong> are billed monthly in advance. Unused hours don't carry over to the next month. You can cancel at any time with one month's written notice by email or WhatsApp.</p>
-      <p><strong>Website packages</strong> follow the written quote we both agree on before work starts, including any deposit and timeline.</p>
+      <p><strong>Website packages</strong> follow the written quote we both agree on before work starts, including any deposit and timeline. Timelines start once I have received all required content, materials and approvals. The number of revision rounds is stated in the quote, and extra changes are quoted first.</p>
       <p><strong>Refunds.</strong> Work already completed is not refundable. If you are not happy with something, please tell me and I will do my best to put it right.</p>
       <p><strong>Digital products</strong> in the SheMoney Store are delivered instantly and follow the terms shown in the store.</p>
     </details>
@@ -746,7 +731,7 @@ footer .wrap{padding-block:56px 40px;display:flex;flex-direction:column;gap:36px
   <div class="wrap">
     <a href="#top" class="big" style="text-decoration:none">She<span>Money</span></a>
     <div class="foot-row">
-      <span>Her Money. Her Power. Her Legacy. © 2026 SheMoney<br>SheMoney is a division of Intensive Wealth Online (Pty) Ltd · Reg. No. 2024/725180/07 · Company email: elsiewilson@intensivewealthonline.co.za</span>
+      <span>Her Money. Her Power. Her Legacy. © 2026 SheMoney<br>SheMoney is a division of Intensive Wealth Online (Pty) Ltd · Reg. No. 2024/725180/07 · Company email: elsiewilson@intensivewealthonline.co.za<br><span id="hours" style="display:block;margin-top:12px"><strong>Operating hours (SAST)</strong><br>Monday to Friday 18:00–22:00<br>Saturday 09:00–17:00<br>Sunday 09:00–15:00</span></span>
       <nav>
         <a href="#va-services">VA Services</a>
         <a href="#web-design">Web Design</a>
